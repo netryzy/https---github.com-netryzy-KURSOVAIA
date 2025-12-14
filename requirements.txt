@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+fastapi[standard]
+sqlalchemy[asyncio]
+pydantic
+python-jose[cryptography]
+bcrypt
+python-multipart
+aiosqlite
